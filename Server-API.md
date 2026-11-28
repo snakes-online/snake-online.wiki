@@ -69,7 +69,7 @@ respectively.
 ## WebSocket
 
 Connect to `ws://<host>/ws`. The client sends room / direction / chat messages and the server
-broadcasts authoritative state每 tick. See `dist/game.js` for the exact frame shapes — they
+broadcasts authoritative state on every tick. See `dist/game.js` for the exact frame shapes — they
 change faster than this page does.
 
 ## Admin endpoints
