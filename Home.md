@@ -3,7 +3,7 @@
 Real-time multiplayer Snake served by a **zero-dependency** Node.js server — the WebSocket
 protocol is hand-written, so no framework and no `npm install`.
 
-**Play:** <https://snake-online.up.railway.app>
+**Play:** <https://snake-online.hostless.app>
 **Source:** <https://github.com/s2ys9jgn4d-star/snake-online>
 **Releases:** <https://github.com/s2ys9jgn4d-star/snake-online/releases>
 
