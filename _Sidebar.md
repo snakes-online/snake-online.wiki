@@ -1,4 +1,4 @@
-### Snake Online · 双语 Wiki
+### Snake Online · Bilingual Wiki
 
 **EN**
 - [[Home]]
