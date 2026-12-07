@@ -4,7 +4,7 @@
 
 Real-time multiplayer Snake served by a **zero-dependency** Node.js server — the WebSocket protocol is hand-written, so no framework and no `npm install`.
 
-**Play:** <https://snake-online.us.ci> · **Mirror:** <https://snakes-online.github.io>
+**Play:** <https://snake-online.us.ci>
 **Source:** <https://github.com/snakes-online/snake-online>
 **Releases:** <https://github.com/snakes-online/snake-online/releases>
 
@@ -51,7 +51,7 @@ All builds live on the [Releases page](https://github.com/snakes-online/snake-on
 
 实时多人贪吃蛇，服务端是**零依赖**的 Node.js 进程——WebSocket 协议是手写的，没有框架，也不用 `npm install`。
 
-**线上：** <https://snake-online.us.ci> · **镜像：** <https://snakes-online.github.io>
+**线上：** <https://snake-online.us.ci>
 **源码：** <https://github.com/snakes-online/snake-online>
 **发布：** <https://github.com/snakes-online/snake-online/releases>
 
